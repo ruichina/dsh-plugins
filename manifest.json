@@ -1,18 +1,28 @@
 {
-  "schemaVersion": 1,
+  "devices": [
+    {
+      "arch": "x64",
+      "dshVersion": "0.2.2-rc.5",
+      "id": "dev-32f872d0c76c3bf2",
+      "lastCommit": "48977c4494a680822dabe0a04e195b887dd152b5",
+      "lastResult": "ok",
+      "lastSyncAt": "2026-11-30T10:20:12.010Z",
+      "name": "wangzr",
+      "platform": "win32",
+      "pluginVersion": "0.2.13",
+      "updatedAt": "2026-11-30T10:20:12.010Z"
+    }
+  ],
   "generator": {
     "name": "dsh-plugins-git-sync",
-    "version": "0.2.13"
+    "version": "0.3.2"
   },
-  "createdAt": "2026-11-24T01:59:44.004Z",
-  "updatedAt": "2026-11-24T01:59:44.004Z",
+  "migratedFrom": 1,
   "profiles": {
     "desktop": {
-      "pluginCount": 13,
-      "updatedAt": "2026-11-24T01:59:44.004Z"
+      "pluginCount": 24
     }
   },
-  "devices": [
-    "dev-32f872d0c76c3bf2"
-  ]
+  "schemaVersion": 2,
+  "updatedAt": "2026-11-30T10:20:12.010Z"
 }
