@@ -1,5 +1,5 @@
 {
-  "baseCommit": "57ce1cf2dbf890c7d12075e0b0f14f2b9d013f55",
+  "baseCommit": "68542e10a946d9957fbb549f69a7959ae40a5946",
   "device": {
     "arch": "x64",
     "dshVersion": "0.2.2-rc.5",
@@ -19,7 +19,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.20.2",
       "versionPolicy": "track"
@@ -34,7 +34,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.8.13",
       "versionPolicy": "track"
@@ -49,7 +49,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "3.27.6",
       "versionPolicy": "track"
@@ -64,7 +64,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "5.10.17",
       "versionPolicy": "track"
@@ -72,16 +72,16 @@
     "@vectorize-io/hindsight-coding-agents": {
       "enabled": true,
       "id": "@vectorize-io/hindsight-coding-agents",
-      "installSpec": "@vectorize-io/hindsight-coding-agents@0.9.0",
+      "installSpec": "@vectorize-io/hindsight-coding-agents@0.9.1",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "versionPolicy": "track"
     },
     "@xmanrui/dsh-im": {
@@ -94,7 +94,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "5.10.0",
       "versionPolicy": "track"
@@ -109,7 +109,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.12",
       "versionPolicy": "track"
@@ -124,7 +124,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.218",
       "versionPolicy": "track"
@@ -132,16 +132,16 @@
     "brooks-lint": {
       "enabled": true,
       "id": "brooks-lint",
-      "installSpec": "brooks-lint@2.0.0",
+      "installSpec": "brooks-lint@2.1.0",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "versionPolicy": "track"
     },
     "dsh-at-file": {
@@ -154,7 +154,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.6.3",
       "versionPolicy": "track"
@@ -169,7 +169,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.33.0",
       "versionPolicy": "track"
@@ -184,7 +184,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.89.0",
       "versionPolicy": "track"
@@ -199,7 +199,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.15.3",
       "versionPolicy": "track"
@@ -214,7 +214,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.3.1",
       "versionPolicy": "track"
@@ -229,7 +229,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.4.1",
       "versionPolicy": "track"
@@ -244,7 +244,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.4",
       "versionPolicy": "track"
@@ -252,16 +252,16 @@
     "dsh-mnemon": {
       "enabled": true,
       "id": "dsh-mnemon",
-      "installSpec": "dsh-mnemon@0.5.58",
+      "installSpec": "dsh-mnemon@0.5.59",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.5.58",
+      "version": "0.5.59",
       "versionPolicy": "track"
     },
     "dsh-openfin": {
@@ -274,7 +274,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.5.0",
       "versionPolicy": "track"
@@ -289,7 +289,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.5.7",
       "versionPolicy": "track"
@@ -304,7 +304,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.1",
       "versionPolicy": "track"
@@ -319,7 +319,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.25.0",
       "versionPolicy": "track"
@@ -334,7 +334,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.6",
       "versionPolicy": "track"
@@ -349,7 +349,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.2.0",
       "versionPolicy": "track"
@@ -364,7 +364,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.0",
       "versionPolicy": "track"
@@ -379,7 +379,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-03T07:44:53.391Z",
+      "updatedAt": "2026-12-03T09:07:56.434Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.85.2",
       "versionPolicy": "track"
@@ -392,8 +392,8 @@
   "status": {
     "lastError": null,
     "lastResult": "ok",
-    "lastSyncAt": "2026-12-03T07:44:53.391Z",
+    "lastSyncAt": "2026-12-03T09:07:56.434Z",
     "pendingActivation": []
   },
-  "updatedAt": "2026-12-03T07:44:53.391Z"
+  "updatedAt": "2026-12-03T09:07:56.434Z"
 }
