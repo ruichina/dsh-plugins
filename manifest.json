@@ -4,13 +4,13 @@
       "arch": "x64",
       "dshVersion": "0.2.2-rc.5",
       "id": "dev-32f872d0c76c3bf2",
-      "lastCommit": "68542e10a946d9957fbb549f69a7959ae40a5946",
+      "lastCommit": "d8631862f437477ebf11283279d203d26db81ced",
       "lastResult": "ok",
-      "lastSyncAt": "2026-12-03T09:07:56.434Z",
+      "lastSyncAt": "2026-12-06T12:56:09.730Z",
       "name": "wangzr",
       "platform": "win32",
       "pluginVersion": "0.3.2",
-      "updatedAt": "2026-12-03T09:07:56.434Z"
+      "updatedAt": "2026-12-06T12:56:09.730Z"
     }
   ],
   "generator": {
@@ -20,9 +20,9 @@
   "migratedFrom": 1,
   "profiles": {
     "desktop": {
-      "pluginCount": 25
+      "pluginCount": 28
     }
   },
   "schemaVersion": 2,
-  "updatedAt": "2026-12-03T09:07:56.434Z"
+  "updatedAt": "2026-12-06T12:56:09.730Z"
 }
