@@ -1,5 +1,5 @@
 {
-  "baseCommit": "d8631862f437477ebf11283279d203d26db81ced",
+  "baseCommit": "ddc7e394f24dd8d0943b644a434705c1af316cdb",
   "device": {
     "arch": "x64",
     "dshVersion": "0.2.2-rc.5",
@@ -10,7 +10,7 @@
   },
   "plugins": {
     "@deepseek-harness-tui/dsh-tui": {
-      "enabled": false,
+      "enabled": true,
       "id": "@deepseek-harness-tui/dsh-tui",
       "installSpec": "@deepseek-harness-tui/dsh-tui@0.20.2",
       "origin": "npm",
@@ -19,7 +19,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.20.2",
       "versionPolicy": "track"
@@ -34,13 +34,13 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.8.13",
       "versionPolicy": "track"
     },
     "@liustack/modlens": {
-      "enabled": false,
+      "enabled": true,
       "id": "@liustack/modlens",
       "installSpec": "@liustack/modlens@3.27.6",
       "origin": "npm",
@@ -49,13 +49,13 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "3.27.6",
       "versionPolicy": "track"
     },
     "@liustack/modsearch": {
-      "enabled": false,
+      "enabled": true,
       "id": "@liustack/modsearch",
       "installSpec": "@liustack/modsearch@5.10.17",
       "origin": "npm",
@@ -64,7 +64,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "5.10.17",
       "versionPolicy": "track"
@@ -79,7 +79,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.9.1",
       "versionPolicy": "track"
@@ -94,7 +94,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "5.10.0",
       "versionPolicy": "track"
@@ -109,13 +109,13 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.12",
       "versionPolicy": "track"
     },
     "billion-context": {
-      "enabled": false,
+      "enabled": true,
       "id": "billion-context",
       "installSpec": "billion-context@0.1.218",
       "origin": "npm",
@@ -124,7 +124,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.218",
       "versionPolicy": "track"
@@ -139,9 +139,24 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "2.1.0",
+      "versionPolicy": "track"
+    },
+    "dsh-at-file": {
+      "enabled": true,
+      "id": "dsh-at-file",
+      "installSpec": "dsh-at-file@0.6.3",
+      "origin": "npm",
+      "pinnedVersion": null,
+      "scope": {
+        "mode": "all"
+      },
+      "syncable": true,
+      "updatedAt": "2026-12-06T13:00:24.346Z",
+      "updatedBy": "dev-32f872d0c76c3bf2",
+      "version": "0.6.3",
       "versionPolicy": "track"
     },
     "dsh-better-sidebar": {
@@ -154,13 +169,13 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.33.0",
       "versionPolicy": "track"
     },
     "dsh-context": {
-      "enabled": false,
+      "enabled": true,
       "id": "dsh-context",
       "installSpec": "dsh-context@0.89.0",
       "origin": "npm",
@@ -169,7 +184,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.89.0",
       "versionPolicy": "track"
@@ -184,7 +199,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.9.104",
       "versionPolicy": "track"
@@ -199,13 +214,13 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.15.3",
       "versionPolicy": "track"
     },
     "dsh-game-center": {
-      "enabled": false,
+      "enabled": true,
       "id": "dsh-game-center",
       "installSpec": "dsh-game-center@1.3.1",
       "origin": "npm",
@@ -214,7 +229,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.3.1",
       "versionPolicy": "track"
@@ -229,7 +244,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.4.1",
       "versionPolicy": "track"
@@ -244,7 +259,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.4",
       "versionPolicy": "track"
@@ -259,7 +274,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.2.0",
       "versionPolicy": "track"
@@ -274,7 +289,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.5.59",
       "versionPolicy": "track"
@@ -289,13 +304,13 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.5.0",
       "versionPolicy": "track"
     },
     "dsh-ops": {
-      "enabled": false,
+      "enabled": true,
       "id": "dsh-ops",
       "installSpec": "dsh-ops@0.5.7",
       "origin": "npm",
@@ -304,7 +319,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.5.7",
       "versionPolicy": "track"
@@ -319,13 +334,13 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.1",
       "versionPolicy": "track"
     },
     "dsh-rewind-plugin": {
-      "enabled": false,
+      "enabled": true,
       "id": "dsh-rewind-plugin",
       "installSpec": "dsh-rewind-plugin@0.25.0",
       "origin": "npm",
@@ -334,7 +349,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.25.0",
       "versionPolicy": "track"
@@ -349,13 +364,13 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.6",
       "versionPolicy": "track"
     },
     "dsh-stock-panel": {
-      "enabled": false,
+      "enabled": true,
       "id": "dsh-stock-panel",
       "installSpec": "dsh-stock-panel@0.2.0",
       "origin": "npm",
@@ -364,7 +379,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.2.0",
       "versionPolicy": "track"
@@ -379,7 +394,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.25.1",
       "versionPolicy": "track"
@@ -394,7 +409,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "4.13.6",
       "versionPolicy": "track"
@@ -409,7 +424,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.0",
       "versionPolicy": "track"
@@ -424,7 +439,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-06T12:56:09.730Z",
+      "updatedAt": "2026-12-06T13:00:24.346Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.85.2",
       "versionPolicy": "track"
@@ -437,8 +452,8 @@
   "status": {
     "lastError": null,
     "lastResult": "ok",
-    "lastSyncAt": "2026-12-06T12:56:09.730Z",
+    "lastSyncAt": "2026-12-06T13:00:24.346Z",
     "pendingActivation": []
   },
-  "updatedAt": "2026-12-06T12:56:09.730Z"
+  "updatedAt": "2026-12-06T13:00:24.346Z"
 }
