@@ -6,9 +6,39 @@
       "id": "@liustack/modsearch"
     },
     {
+      "at": "2026-12-11T06:29:17.299Z",
+      "by": "dev-32f872d0c76c3bf2",
+      "id": "@vectorize-io/hindsight-coding-agents"
+    },
+    {
+      "at": "2026-12-11T06:29:17.299Z",
+      "by": "dev-32f872d0c76c3bf2",
+      "id": "cost-per-turn"
+    },
+    {
+      "at": "2026-12-11T06:29:17.299Z",
+      "by": "dev-32f872d0c76c3bf2",
+      "id": "dsh-at-file"
+    },
+    {
+      "at": "2026-12-11T06:29:17.299Z",
+      "by": "dev-32f872d0c76c3bf2",
+      "id": "dsh-context"
+    },
+    {
       "at": "2026-12-11T06:23:42.306Z",
       "by": "dev-32f872d0c76c3bf2",
       "id": "dsh-game-center"
+    },
+    {
+      "at": "2026-12-11T06:29:17.299Z",
+      "by": "dev-32f872d0c76c3bf2",
+      "id": "dsh-git-scm"
+    },
+    {
+      "at": "2026-12-11T06:29:17.299Z",
+      "by": "dev-32f872d0c76c3bf2",
+      "id": "dsh-model-balances"
     },
     {
       "at": "2026-12-11T06:23:42.306Z",
@@ -19,8 +49,13 @@
       "at": "2026-12-11T06:23:42.306Z",
       "by": "dev-32f872d0c76c3bf2",
       "id": "dsh-stock-panel"
+    },
+    {
+      "at": "2026-12-11T06:29:17.299Z",
+      "by": "dev-32f872d0c76c3bf2",
+      "id": "dsh-toolbox-ui"
     }
   ],
   "schemaVersion": 2,
-  "updatedAt": "2026-12-11T06:23:42.306Z"
+  "updatedAt": "2026-12-11T06:29:17.299Z"
 }
