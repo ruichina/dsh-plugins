@@ -1,0 +1,26 @@
+{
+  "removed": [
+    {
+      "at": "2026-12-11T06:23:42.306Z",
+      "by": "dev-32f872d0c76c3bf2",
+      "id": "@liustack/modsearch"
+    },
+    {
+      "at": "2026-12-11T06:23:42.306Z",
+      "by": "dev-32f872d0c76c3bf2",
+      "id": "dsh-game-center"
+    },
+    {
+      "at": "2026-12-11T06:23:42.306Z",
+      "by": "dev-32f872d0c76c3bf2",
+      "id": "dsh-openfin"
+    },
+    {
+      "at": "2026-12-11T06:23:42.306Z",
+      "by": "dev-32f872d0c76c3bf2",
+      "id": "dsh-stock-panel"
+    }
+  ],
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-11T06:23:42.306Z"
+}
