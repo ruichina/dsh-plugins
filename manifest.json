@@ -2,15 +2,15 @@
   "devices": [
     {
       "arch": "x64",
-      "dshVersion": "0.2.2-rc.5",
+      "dshVersion": "0.3.0-rc.2",
       "id": "dev-32f872d0c76c3bf2",
-      "lastCommit": "0132668d6127055325a8e485296e00c24c28ad83",
-      "lastResult": "no-changes",
-      "lastSyncAt": "2026-12-11T06:48:25.147Z",
+      "lastCommit": "07bdf0638cd1a416dc9cb0fc685282c1786b3542",
+      "lastResult": "ok",
+      "lastSyncAt": "2026-12-15T09:37:54.444Z",
       "name": "wangzr",
       "platform": "win32",
       "pluginVersion": "0.3.2",
-      "updatedAt": "2026-12-11T06:48:25.147Z"
+      "updatedAt": "2026-12-15T09:37:54.444Z"
     }
   ],
   "generator": {
@@ -20,9 +20,9 @@
   "migratedFrom": 1,
   "profiles": {
     "desktop": {
-      "pluginCount": 20
+      "pluginCount": 26
     }
   },
   "schemaVersion": 2,
-  "updatedAt": "2026-12-11T06:48:25.147Z"
+  "updatedAt": "2026-12-15T09:37:54.444Z"
 }

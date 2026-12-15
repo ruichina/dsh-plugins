@@ -1,6 +1,11 @@
 {
   "removed": [
     {
+      "at": "2026-12-15T09:37:54.444Z",
+      "by": "dev-32f872d0c76c3bf2",
+      "id": "@kenz1117/dsh-ui-usage-billing"
+    },
+    {
       "at": "2026-12-11T06:23:42.306Z",
       "by": "dev-32f872d0c76c3bf2",
       "id": "@liustack/modsearch"
@@ -57,5 +62,5 @@
     }
   ],
   "schemaVersion": 2,
-  "updatedAt": "2026-12-11T06:48:25.147Z"
+  "updatedAt": "2026-12-15T09:37:54.444Z"
 }
