@@ -1,5 +1,39 @@
 {
   "plugins": {
+    "@chrischjh/dsh-rea": {
+      "builtIn": false,
+      "displayName": "dsh-rea",
+      "enabled": true,
+      "id": "@chrischjh/dsh-rea",
+      "installSpec": "@chrischjh/dsh-rea@0.4.3",
+      "name": "@chrischjh/dsh-rea",
+      "origin": "npm",
+      "pathOnly": false,
+      "rows": [
+        {
+          "enabled": true,
+          "entryId": "include:dsh-rea",
+          "moduleName": "@chrischjh/dsh-rea",
+          "rowId": "dsh-rea"
+        },
+        {
+          "enabled": false,
+          "entryId": "include:dsh-rea-mcp",
+          "moduleName": "@deepseek-ai/dsh-mcp-client",
+          "rowId": "dsh-rea-mcp"
+        },
+        {
+          "enabled": true,
+          "entryId": "include:dsh-rea-mcp-windows",
+          "moduleName": "@deepseek-ai/dsh-mcp-client",
+          "rowId": "dsh-rea-mcp-windows"
+        }
+      ],
+      "syncable": true,
+      "updatedAt": "2026-12-24T12:46:11.246Z",
+      "updatedBy": "dev-32f872d0c76c3bf2",
+      "version": "0.4.3"
+    },
     "@deepseek-harness-tui/dsh-tui": {
       "builtIn": false,
       "enabled": false,
@@ -39,7 +73,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.399Z",
+      "updatedAt": "2026-12-24T12:46:10.996Z",
       "updatedBy": "",
       "version": null
     },
@@ -48,7 +82,7 @@
       "displayName": "@lemoncat7/dsh-ssh",
       "enabled": true,
       "id": "@lemoncat7/dsh-ssh",
-      "installSpec": "@lemoncat7/dsh-ssh@1.23.0",
+      "installSpec": "@lemoncat7/dsh-ssh@1.25.0",
       "name": "@lemoncat7/dsh-ssh",
       "origin": "npm",
       "pathOnly": false,
@@ -61,9 +95,9 @@
         }
       ],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.735Z",
+      "updatedAt": "2026-12-24T12:46:11.246Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "1.23.0"
+      "version": "1.25.0"
     },
     "@liustack/modlens": {
       "builtIn": false,
@@ -75,27 +109,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T09:37:54.444Z",
+      "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "3.28.1"
     },
     "@liustack/modsearch": {
       "builtIn": false,
-      "displayName": "@liustack/modsearch",
       "enabled": true,
       "id": "@liustack/modsearch",
       "installSpec": "@liustack/modsearch@5.10.17",
       "name": "@liustack/modsearch",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:modsearch",
-          "moduleName": "@liustack/modsearch",
-          "rowId": "modsearch"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -117,21 +143,13 @@
     },
     "@tt-a1i/archify-dsh": {
       "builtIn": false,
-      "displayName": "@tt-a1i/archify-dsh",
       "enabled": true,
       "id": "@tt-a1i/archify-dsh",
       "installSpec": "@tt-a1i/archify-dsh@1.2.0",
       "name": "@tt-a1i/archify-dsh",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:archify-skill-filesystem",
-          "moduleName": "@deepseek-ai/dsh-skill-filesystem",
-          "rowId": "archify-skill-filesystem"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -142,7 +160,7 @@
       "displayName": "@vectorize-io/hindsight-coding-agents",
       "enabled": true,
       "id": "@vectorize-io/hindsight-coding-agents",
-      "installSpec": "@vectorize-io/hindsight-coding-agents@0.9.1",
+      "installSpec": "@vectorize-io/hindsight-coding-agents@0.10.1",
       "name": "@vectorize-io/hindsight-coding-agents",
       "origin": "npm",
       "pathOnly": false,
@@ -155,27 +173,19 @@
         }
       ],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.735Z",
+      "updatedAt": "2026-12-24T12:46:11.246Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.9.1"
+      "version": "0.10.1"
     },
     "@xmanrui/dsh-im": {
       "builtIn": false,
-      "displayName": "IM bots (dsh-im)",
       "enabled": true,
       "id": "@xmanrui/dsh-im",
       "installSpec": "@xmanrui/dsh-im@5.14.1",
       "name": "@xmanrui/dsh-im",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:xmanrui-dsh-im",
-          "moduleName": "@xmanrui/dsh-im",
-          "rowId": "xmanrui-dsh-im"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -191,7 +201,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T09:37:54.444Z",
+      "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.14"
     },
@@ -205,7 +215,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T09:37:54.444Z",
+      "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.219"
     },
@@ -214,7 +224,7 @@
       "displayName": "brooks-lint",
       "enabled": true,
       "id": "brooks-lint",
-      "installSpec": "brooks-lint@2.2.0",
+      "installSpec": "brooks-lint@3.0.0",
       "name": "brooks-lint",
       "origin": "npm",
       "pathOnly": false,
@@ -227,9 +237,9 @@
         }
       ],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.735Z",
+      "updatedAt": "2026-12-24T12:46:11.246Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "2.2.0"
+      "version": "3.0.0"
     },
     "cost-per-turn": {
       "builtIn": false,
@@ -242,7 +252,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.399Z",
+      "updatedAt": "2026-12-24T12:46:10.996Z",
       "updatedBy": "",
       "version": null
     },
@@ -257,30 +267,38 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.399Z",
+      "updatedAt": "2026-12-24T12:46:10.996Z",
       "updatedBy": "",
       "version": null
     },
     "dsh-better-sidebar": {
       "builtIn": false,
+      "displayName": "Better Sidebar",
       "enabled": true,
       "id": "dsh-better-sidebar",
-      "installSpec": "dsh-better-sidebar@0.35.1",
+      "installSpec": "dsh-better-sidebar@0.36.0",
       "name": "dsh-better-sidebar",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [],
+      "rows": [
+        {
+          "enabled": true,
+          "entryId": "include:better-sidebar",
+          "moduleName": "dsh-better-sidebar",
+          "rowId": "better-sidebar"
+        }
+      ],
       "syncable": true,
-      "updatedAt": "2026-12-15T09:37:54.444Z",
+      "updatedAt": "2026-12-24T12:46:11.246Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.35.1"
+      "version": "0.36.0"
     },
     "dsh-context": {
       "builtIn": false,
       "displayName": "Context (dsh-context)",
       "enabled": true,
       "id": "dsh-context",
-      "installSpec": "dsh-context@0.97.0",
+      "installSpec": "dsh-context@0.99.1",
       "name": "dsh-context",
       "origin": "npm",
       "pathOnly": false,
@@ -293,16 +311,16 @@
         }
       ],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.735Z",
+      "updatedAt": "2026-12-24T12:46:11.246Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.97.0"
+      "version": "0.99.1"
     },
     "dsh-cost-meter": {
       "builtIn": false,
       "displayName": "dsh-cost-meter",
       "enabled": true,
       "id": "dsh-cost-meter",
-      "installSpec": "dsh-cost-meter@1.9.120",
+      "installSpec": "dsh-cost-meter@1.9.122",
       "name": "dsh-cost-meter",
       "origin": "npm",
       "pathOnly": false,
@@ -315,27 +333,19 @@
         }
       ],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.735Z",
+      "updatedAt": "2026-12-24T12:46:11.246Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "1.9.120"
+      "version": "1.9.122"
     },
     "dsh-ego-browser": {
       "builtIn": false,
-      "displayName": "dsh-ego-browser",
       "enabled": true,
       "id": "dsh-ego-browser",
       "installSpec": "dsh-ego-browser@0.17.3",
       "name": "dsh-ego-browser",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:ego-browser",
-          "moduleName": "dsh-ego-browser",
-          "rowId": "ego-browser"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -352,7 +362,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.399Z",
+      "updatedAt": "2026-12-24T12:46:10.996Z",
       "updatedBy": "",
       "version": null
     },
@@ -380,7 +390,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T09:37:54.444Z",
+      "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.4"
     },
@@ -389,7 +399,7 @@
       "displayName": "Git Tool Window",
       "enabled": true,
       "id": "dsh-ide-git",
-      "installSpec": "dsh-ide-git@0.42.1",
+      "installSpec": "dsh-ide-git@0.44.0",
       "name": "dsh-ide-git",
       "origin": "npm",
       "pathOnly": false,
@@ -402,9 +412,9 @@
         }
       ],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.735Z",
+      "updatedAt": "2026-12-24T12:46:11.246Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.42.1"
+      "version": "0.44.0"
     },
     "dsh-mcp-progressive": {
       "builtIn": false,
@@ -445,23 +455,31 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.399Z",
+      "updatedAt": "2026-12-24T12:46:10.996Z",
       "updatedBy": "",
       "version": null
     },
     "dsh-mole": {
       "builtIn": false,
+      "displayName": "Mole",
       "enabled": true,
       "id": "dsh-mole",
-      "installSpec": "dsh-mole@0.1.10",
+      "installSpec": "dsh-mole@0.1.12",
       "name": "dsh-mole",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [],
+      "rows": [
+        {
+          "enabled": true,
+          "entryId": "include:mole",
+          "moduleName": "dsh-mole",
+          "rowId": "mole"
+        }
+      ],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.735Z",
+      "updatedAt": "2026-12-24T12:46:11.246Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.1.10"
+      "version": "0.1.12"
     },
     "dsh-openfin": {
       "builtIn": false,
@@ -474,7 +492,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.399Z",
+      "updatedAt": "2026-12-24T12:46:10.996Z",
       "updatedBy": "",
       "version": null
     },
@@ -488,28 +506,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T09:37:54.444Z",
+      "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.5.7"
     },
     "dsh-plugin-aitoearn": {
       "builtIn": false,
-      "displayName": "Aitoearn",
       "enabled": true,
       "id": "dsh-plugin-aitoearn",
       "installSpec": "github:yikart/AiToEarn#path:/skills/dsh-plugin-aitoearn",
       "name": "dsh-plugin-aitoearn",
       "origin": "git",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:dsh-plugin-aitoearn",
-          "moduleName": "dsh-plugin-aitoearn",
-          "rowId": "dsh-plugin-aitoearn"
-        }
-      ],
-      "source": "github:yikart/AiToEarn#path:/skills/dsh-plugin-aitoearn",
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -519,13 +528,13 @@
       "builtIn": false,
       "enabled": true,
       "id": "dsh-polymarket-knowhow",
-      "installSpec": "github:fashionmascherine-svg/dsh-polymarket-knowhow",
+      "installSpec": "github:fashionmascherine-svg/dsh-polymarket-knowhow#df5a349972b8d59f8bc5200b5004c5aba0e8bbc0",
       "name": "dsh-polymarket-knowhow",
       "origin": "git",
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T09:37:54.444Z",
+      "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.1"
     },
@@ -553,7 +562,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T09:37:54.444Z",
+      "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.6"
     },
@@ -568,7 +577,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.399Z",
+      "updatedAt": "2026-12-24T12:46:10.996Z",
       "updatedBy": "",
       "version": null
     },
@@ -583,23 +592,31 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.399Z",
+      "updatedAt": "2026-12-24T12:46:10.996Z",
       "updatedBy": "",
       "version": null
     },
     "dsh-sysline": {
       "builtIn": false,
+      "displayName": "System Monitor",
       "enabled": true,
       "id": "dsh-sysline",
-      "installSpec": "dsh-sysline@0.1.4",
+      "installSpec": "dsh-sysline@1.0.0",
       "name": "dsh-sysline",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [],
+      "rows": [
+        {
+          "enabled": true,
+          "entryId": "include:dsh-sysline",
+          "moduleName": "dsh-sysline",
+          "rowId": "dsh-sysline"
+        }
+      ],
       "syncable": true,
-      "updatedAt": "2026-12-15T09:37:54.444Z",
+      "updatedAt": "2026-12-24T12:46:11.246Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.1.4"
+      "version": "1.0.0"
     },
     "dsh-thinking-levels": {
       "builtIn": false,
@@ -617,21 +634,13 @@
     },
     "dsh-toolbox-ui": {
       "builtIn": false,
-      "displayName": "dsh-toolbox-ui",
       "enabled": true,
       "id": "dsh-toolbox-ui",
       "installSpec": "dsh-toolbox-ui@2.1.0",
       "name": "dsh-toolbox-ui",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:mcp-manager-ui",
-          "moduleName": "dsh-toolbox-ui",
-          "rowId": "mcp-manager-ui"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -653,35 +662,35 @@
     },
     "dshmarket": {
       "builtIn": false,
+      "displayName": "dshmarket",
       "enabled": true,
       "id": "dshmarket",
-      "installSpec": "dshmarket@1.88.4",
+      "installSpec": "dshmarket@1.88.11",
       "name": "dshmarket",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [],
+      "rows": [
+        {
+          "enabled": true,
+          "entryId": "include:dsh-market",
+          "moduleName": "dshmarket",
+          "rowId": "dsh-market"
+        }
+      ],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:23:22.735Z",
+      "updatedAt": "2026-12-24T12:46:11.246Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "1.88.4"
+      "version": "1.88.11"
     },
     "superpowers-dsh": {
       "builtIn": false,
-      "displayName": "superpowers-dsh",
       "enabled": true,
       "id": "superpowers-dsh",
       "installSpec": "superpowers-dsh@0.5.0",
       "name": "superpowers-dsh",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:superpowers-dsh",
-          "moduleName": "superpowers-dsh",
-          "rowId": "superpowers-dsh"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-24T12:23:22.735Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -690,5 +699,5 @@
   },
   "profile": "desktop",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T12:23:22.735Z"
+  "updatedAt": "2026-12-24T12:46:11.246Z"
 }
