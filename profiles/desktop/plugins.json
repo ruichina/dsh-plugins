@@ -7,167 +7,37 @@
       "id": "@chrischjh/dsh-rea",
       "installSpec": null,
       "name": "@chrischjh/dsh-rea",
-      "origin": "npm",
+      "origin": "unknown",
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
-      "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.4.3"
+      "updatedAt": "2026-12-29T10:30:26.285Z",
+      "updatedBy": "",
+      "version": null
     },
     "@deepseek-harness-tui/dsh-tui": {
       "builtIn": false,
-      "displayName": "dsh-TUI",
       "enabled": true,
       "id": "@deepseek-harness-tui/dsh-tui",
       "installSpec": "@deepseek-harness-tui/dsh-tui@0.22.1",
       "name": "@deepseek-harness-tui/dsh-tui",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": false,
-          "entryId": "include:dsh-tui-storage",
-          "moduleName": "@deepseek-ai/dsh-storage",
-          "rowId": "dsh-tui-storage"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:dsh-tui-storage-json",
-          "moduleName": "@deepseek-ai/dsh-storage-json",
-          "rowId": "dsh-tui-storage-json"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:dsh-tui-storage-domain",
-          "moduleName": "@deepseek-ai/dsh-storage-domain",
-          "rowId": "dsh-tui-storage-domain"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:dsh-tui-workspace",
-          "moduleName": "@deepseek-ai/dsh-workspace",
-          "rowId": "dsh-tui-workspace"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:dsh-tui-code-runtime",
-          "moduleName": "@deepseek-ai/dsh-code-runtime-worker-thread",
-          "rowId": "dsh-tui-code-runtime"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:subagent-model-selection-settings",
-          "moduleName": "@deepseek-ai/dsh-tool-subagent/model-selection-settings",
-          "rowId": "dsh-tui-subagent-model-selection-settings"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:dsh-tui-workspaces",
-          "moduleName": "@deepseek-harness-tui/dsh-tui/workspaces",
-          "rowId": "dsh-tui-workspaces"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:dsh-tui-command-trees",
-          "moduleName": "@deepseek-harness-tui/dsh-tui/command-trees",
-          "rowId": "dsh-tui-command-trees"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:dsh-tui-settings-sections",
-          "moduleName": "@deepseek-harness-tui/dsh-tui/settings-sections",
-          "rowId": "dsh-tui-settings-sections"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:dsh-tui-scenes",
-          "moduleName": "@deepseek-harness-tui/dsh-tui/scenes",
-          "rowId": "dsh-tui-scenes"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:dsh-tui-panels",
-          "moduleName": "@deepseek-harness-tui/dsh-tui/panels",
-          "rowId": "dsh-tui-panels"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:dsh-tui-plugin-host",
-          "moduleName": "@deepseek-harness-tui/dsh-tui/plugin-host",
-          "rowId": "dsh-tui-plugin-host"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:dsh-tui-extensions",
-          "moduleName": "@deepseek-harness-tui/dsh-tui/extensions",
-          "rowId": "dsh-tui-extensions"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:dsh-tui-agent-presets",
-          "moduleName": "@deepseek-ai/dsh-agent-presets",
-          "rowId": "dsh-tui-agent-presets"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:dsh-tui-agent-preset-registry",
-          "moduleName": "@deepseek-ai/dsh-agent-preset-registry",
-          "rowId": "dsh-tui-agent-preset-registry"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:dsh-tui-cordis-host-runner",
-          "moduleName": "@deepseek-ai/dsh-cordis-host-runner",
-          "rowId": "dsh-tui-cordis-host-runner"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:dsh-tui-webserver",
-          "moduleName": "@deepseek-ai/dsh-host-webserver",
-          "rowId": "dsh-tui-webserver"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:dsh-tui-auth",
-          "moduleName": "@deepseek-harness-tui/dsh-tui/oauth",
-          "rowId": "dsh-tui-auth"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:dsh-tui",
-          "moduleName": "@deepseek-harness-tui/dsh-tui",
-          "rowId": "dsh-tui"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:working-activity",
-          "moduleName": "@deepseek-harness-tui/dsh-tui/working-activity",
-          "rowId": "working-activity"
-        }
-      ],
+      "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.591Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.22.1"
     },
     "@ebony-vinyl/dsh-our-free-model": {
       "builtIn": false,
-      "displayName": "Our Free Model",
       "enabled": true,
       "id": "@ebony-vinyl/dsh-our-free-model",
       "installSpec": "@ebony-vinyl/dsh-our-free-model@3.2.8",
       "name": "@ebony-vinyl/dsh-our-free-model",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:our-free-model",
-          "moduleName": "@ebony-vinyl/dsh-our-free-model",
-          "rowId": "our-free-model"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -184,27 +54,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.442Z",
+      "updatedAt": "2026-12-29T10:30:26.285Z",
       "updatedBy": "",
       "version": null
     },
     "@lemoncat7/dsh-ssh": {
       "builtIn": false,
-      "displayName": "@lemoncat7/dsh-ssh",
       "enabled": true,
       "id": "@lemoncat7/dsh-ssh",
       "installSpec": "@lemoncat7/dsh-ssh@1.26.0",
       "name": "@lemoncat7/dsh-ssh",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:ssh",
-          "moduleName": "@lemoncat7/dsh-ssh",
-          "rowId": "ssh"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -220,27 +82,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:51:37.130Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "3.28.1"
     },
     "@liustack/modsearch": {
       "builtIn": false,
-      "displayName": "@liustack/modsearch",
       "enabled": true,
       "id": "@liustack/modsearch",
       "installSpec": "@liustack/modsearch@5.10.19",
       "name": "@liustack/modsearch",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:modsearch",
-          "moduleName": "@liustack/modsearch",
-          "rowId": "modsearch"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -248,25 +102,39 @@
     },
     "@michengai/dsh-code-review": {
       "builtIn": false,
-      "displayName": "Code Review",
       "enabled": true,
       "id": "@michengai/dsh-code-review",
       "installSpec": "@michengai/dsh-code-review@1.0.26",
       "name": "@michengai/dsh-code-review",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:michengai-code-review",
-          "moduleName": "@michengai/dsh-code-review",
-          "rowId": "michengai-code-review"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.26"
+    },
+    "@nanmicoder/dsh-agent-teams": {
+      "builtIn": false,
+      "displayName": "AgentTeams",
+      "enabled": true,
+      "id": "@nanmicoder/dsh-agent-teams",
+      "installSpec": "@nanmicoder/dsh-agent-teams@0.1.34",
+      "name": "@nanmicoder/dsh-agent-teams",
+      "origin": "npm",
+      "pathOnly": false,
+      "rows": [
+        {
+          "enabled": true,
+          "entryId": "include:agent-teams",
+          "moduleName": "@nanmicoder/dsh-agent-teams",
+          "rowId": "agent-teams"
+        }
+      ],
+      "syncable": true,
+      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedBy": "dev-32f872d0c76c3bf2",
+      "version": "0.1.34"
     },
     "@tt-a1i/archify-dsh": {
       "builtIn": false,
@@ -278,7 +146,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:51:37.130Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.2.0"
     },
@@ -292,27 +160,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:51:37.130Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.10.1"
     },
     "@xmanrui/dsh-im": {
       "builtIn": false,
-      "displayName": "IM bots (dsh-im)",
       "enabled": true,
       "id": "@xmanrui/dsh-im",
       "installSpec": "@xmanrui/dsh-im@5.16.1",
       "name": "@xmanrui/dsh-im",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:xmanrui-dsh-im",
-          "moduleName": "@xmanrui/dsh-im",
-          "rowId": "xmanrui-dsh-im"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -320,21 +180,13 @@
     },
     "@zilliz/memsearch-dsh": {
       "builtIn": false,
-      "displayName": "@zilliz/memsearch-dsh",
       "enabled": true,
       "id": "@zilliz/memsearch-dsh",
       "installSpec": "@zilliz/memsearch-dsh@0.1.15",
       "name": "@zilliz/memsearch-dsh",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:memsearch",
-          "moduleName": "@zilliz/memsearch-dsh",
-          "rowId": "memsearch"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -350,7 +202,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:51:37.130Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.219"
     },
@@ -364,7 +216,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:51:37.130Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "3.0.0"
     },
@@ -379,7 +231,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.442Z",
+      "updatedAt": "2026-12-29T10:30:26.285Z",
       "updatedBy": "",
       "version": null
     },
@@ -394,27 +246,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.442Z",
+      "updatedAt": "2026-12-29T10:30:26.285Z",
       "updatedBy": "",
       "version": null
     },
     "dsh-better-sidebar": {
       "builtIn": false,
-      "displayName": "Better Sidebar",
       "enabled": true,
       "id": "dsh-better-sidebar",
       "installSpec": "dsh-better-sidebar@0.37.0",
       "name": "dsh-better-sidebar",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:better-sidebar",
-          "moduleName": "dsh-better-sidebar",
-          "rowId": "better-sidebar"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -422,21 +266,13 @@
     },
     "dsh-context": {
       "builtIn": false,
-      "displayName": "Context (dsh-context)",
       "enabled": true,
       "id": "dsh-context",
       "installSpec": "dsh-context@0.101.3",
       "name": "dsh-context",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:dsh-context",
-          "moduleName": "dsh-context",
-          "rowId": "dsh-context"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -444,21 +280,13 @@
     },
     "dsh-cost-meter": {
       "builtIn": false,
-      "displayName": "Cost meter (dsh-cost-meter)",
       "enabled": true,
       "id": "dsh-cost-meter",
       "installSpec": "dsh-cost-meter@1.9.140",
       "name": "dsh-cost-meter",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:cost-meter",
-          "moduleName": "dsh-cost-meter",
-          "rowId": "cost-meter"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -466,21 +294,13 @@
     },
     "dsh-ego-browser": {
       "builtIn": false,
-      "displayName": "dsh-ego-browser",
       "enabled": true,
       "id": "dsh-ego-browser",
       "installSpec": "dsh-ego-browser@0.18.0",
       "name": "dsh-ego-browser",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:ego-browser",
-          "moduleName": "dsh-ego-browser",
-          "rowId": "ego-browser"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -497,7 +317,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.442Z",
+      "updatedAt": "2026-12-29T10:30:26.285Z",
       "updatedBy": "",
       "version": null
     },
@@ -511,7 +331,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:51:37.130Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.4.1"
     },
@@ -525,27 +345,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:51:37.130Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.4"
     },
     "dsh-ide-git": {
       "builtIn": false,
-      "displayName": "Git Tool Window",
       "enabled": true,
       "id": "dsh-ide-git",
       "installSpec": "dsh-ide-git@0.46.0",
       "name": "dsh-ide-git",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:ide-git",
-          "moduleName": "dsh-ide-git",
-          "rowId": "ide-git"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -561,93 +373,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:51:37.130Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.2.0"
     },
     "dsh-mnemon": {
       "builtIn": false,
-      "displayName": "DSH Mnemon",
       "enabled": true,
       "id": "dsh-mnemon",
       "installSpec": "dsh-mnemon@1.0.8",
       "name": "dsh-mnemon",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:mnemon",
-          "moduleName": "dsh-mnemon",
-          "rowId": "mnemon"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:mnemon-source-runtime",
-          "moduleName": "dsh-mnemon-source-runtime",
-          "rowId": "mnemon-source-runtime"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:mnemon-source-documents",
-          "moduleName": "dsh-mnemon-source-documents",
-          "rowId": "mnemon-source-documents"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:mnemon-source-memory-spaces",
-          "moduleName": "dsh-mnemon-source-memory-spaces",
-          "rowId": "mnemon-source-memory-spaces"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:mnemon-source-skills",
-          "moduleName": "dsh-mnemon-source-skills",
-          "rowId": "mnemon-source-skills"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:mnemon-source-mneko",
-          "moduleName": "dsh-mnemon-source-mneko",
-          "rowId": "mnemon-source-mneko"
-        },
-        {
-          "enabled": true,
-          "entryId": "include:mnemon-strategy-default-three-tier",
-          "moduleName": "dsh-mnemon-strategy-default-three-tier",
-          "rowId": "mnemon-strategy-default-three-tier"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:mnemon-strategy-general",
-          "moduleName": "dsh-mnemon-strategy-general",
-          "rowId": "mnemon-strategy-general"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:mnemon-strategy-auto-capture",
-          "moduleName": "dsh-mnemon-strategy-auto-capture",
-          "rowId": "mnemon-strategy-auto-capture"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:mnemon-strategy-light-context",
-          "moduleName": "dsh-mnemon-strategy-light-context",
-          "rowId": "mnemon-strategy-light-context"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:mnemon-strategy-scoped",
-          "moduleName": "dsh-mnemon-strategy-scoped",
-          "rowId": "mnemon-strategy-scoped"
-        },
-        {
-          "enabled": false,
-          "entryId": "include:mneko",
-          "moduleName": "dsh-mneko",
-          "rowId": "mneko"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -664,27 +402,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.442Z",
+      "updatedAt": "2026-12-29T10:30:26.285Z",
       "updatedBy": "",
       "version": null
     },
     "dsh-mole": {
       "builtIn": false,
-      "displayName": "Mole",
       "enabled": true,
       "id": "dsh-mole",
       "installSpec": "dsh-mole@0.1.13",
       "name": "dsh-mole",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:mole",
-          "moduleName": "dsh-mole",
-          "rowId": "mole"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -701,7 +431,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.442Z",
+      "updatedAt": "2026-12-29T10:30:26.285Z",
       "updatedBy": "",
       "version": null
     },
@@ -729,7 +459,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:51:37.130Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.1"
     },
@@ -743,28 +473,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:51:37.130Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.1"
     },
     "dsh-rea-reverse-preset": {
       "builtIn": false,
-      "displayName": "dsh-rea-reverse-preset",
       "enabled": true,
       "id": "dsh-rea-reverse-preset",
       "installSpec": "github:Verisw/rea-dsh",
       "name": "dsh-rea-reverse-preset",
       "origin": "git",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:preset-reverse",
-          "moduleName": "@deepseek-ai/dsh-agent-preset",
-          "rowId": "preset-reverse"
-        }
-      ],
-      "source": "github:Verisw/rea-dsh",
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -772,21 +493,13 @@
     },
     "dsh-rewind-plugin": {
       "builtIn": false,
-      "displayName": "Conversation rewind",
       "enabled": true,
       "id": "dsh-rewind-plugin",
       "installSpec": "dsh-rewind-plugin@0.30.1",
       "name": "dsh-rewind-plugin",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:dsh-rewind-plugin",
-          "moduleName": "dsh-rewind-plugin",
-          "rowId": "dsh-rewind-plugin"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -802,7 +515,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:51:37.130Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.6"
     },
@@ -817,7 +530,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.442Z",
+      "updatedAt": "2026-12-29T10:30:26.285Z",
       "updatedBy": "",
       "version": null
     },
@@ -832,7 +545,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.442Z",
+      "updatedAt": "2026-12-29T10:30:26.285Z",
       "updatedBy": "",
       "version": null
     },
@@ -846,27 +559,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:51:37.130Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.0"
     },
     "dsh-thinking-levels": {
       "builtIn": false,
-      "displayName": "Thinking Levels",
       "enabled": true,
       "id": "dsh-thinking-levels",
       "installSpec": "dsh-thinking-levels@4.17.27",
       "name": "dsh-thinking-levels",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:dsh-thinking-levels",
-          "moduleName": "dsh-thinking-levels",
-          "rowId": "dsh-thinking-levels"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -874,21 +579,13 @@
     },
     "dsh-toolbox-ui": {
       "builtIn": false,
-      "displayName": "dsh-toolbox-ui",
       "enabled": true,
       "id": "dsh-toolbox-ui",
       "installSpec": "dsh-toolbox-ui@2.3.0",
       "name": "dsh-toolbox-ui",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:mcp-manager-ui",
-          "moduleName": "dsh-toolbox-ui",
-          "rowId": "mcp-manager-ui"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -904,27 +601,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-24T12:51:37.130Z",
+      "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.3"
     },
     "dshmarket": {
       "builtIn": false,
-      "displayName": "dshmarket",
       "enabled": true,
       "id": "dshmarket",
       "installSpec": "dshmarket@1.89.1",
       "name": "dshmarket",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:dsh-market",
-          "moduleName": "dshmarket",
-          "rowId": "dsh-market"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -932,21 +621,13 @@
     },
     "superpowers-dsh": {
       "builtIn": false,
-      "displayName": "superpowers-dsh",
       "enabled": true,
       "id": "superpowers-dsh",
       "installSpec": "superpowers-dsh@0.6.0",
       "name": "superpowers-dsh",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:superpowers-dsh",
-          "moduleName": "superpowers-dsh",
-          "rowId": "superpowers-dsh"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:21:40.592Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
@@ -955,5 +636,5 @@
   },
   "profile": "desktop",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T10:21:40.592Z"
+  "updatedAt": "2026-12-29T10:30:26.545Z"
 }

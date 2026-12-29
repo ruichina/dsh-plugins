@@ -1,5 +1,5 @@
 {
-  "baseCommit": "9c416fa71a7623c2c1a52b6f098eff5b70603dde",
+  "baseCommit": "56f444eb5c4626160693f5de2b261dc548a4a8b9",
   "device": {
     "arch": "x64",
     "dshVersion": "0.4.0-rc.1",
@@ -19,7 +19,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.22.1",
       "versionPolicy": "track"
@@ -34,7 +34,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "3.2.8",
       "versionPolicy": "track"
@@ -49,7 +49,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.26.0",
       "versionPolicy": "track"
@@ -64,7 +64,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "3.28.1",
       "versionPolicy": "track"
@@ -79,7 +79,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "5.10.19",
       "versionPolicy": "track"
@@ -94,9 +94,24 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.26",
+      "versionPolicy": "track"
+    },
+    "@nanmicoder/dsh-agent-teams": {
+      "enabled": true,
+      "id": "@nanmicoder/dsh-agent-teams",
+      "installSpec": "@nanmicoder/dsh-agent-teams@0.1.34",
+      "origin": "npm",
+      "pinnedVersion": null,
+      "scope": {
+        "mode": "all"
+      },
+      "syncable": true,
+      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedBy": "dev-32f872d0c76c3bf2",
+      "version": "0.1.34",
       "versionPolicy": "track"
     },
     "@tt-a1i/archify-dsh": {
@@ -109,7 +124,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.2.0",
       "versionPolicy": "track"
@@ -124,7 +139,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.10.1",
       "versionPolicy": "track"
@@ -139,7 +154,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "5.16.1",
       "versionPolicy": "track"
@@ -154,7 +169,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.15",
       "versionPolicy": "track"
@@ -169,7 +184,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.219",
       "versionPolicy": "track"
@@ -184,7 +199,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "3.0.0",
       "versionPolicy": "track"
@@ -199,7 +214,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.6.3",
       "versionPolicy": "track"
@@ -214,7 +229,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.37.0",
       "versionPolicy": "track"
@@ -229,7 +244,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.101.3",
       "versionPolicy": "track"
@@ -244,7 +259,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.9.140",
       "versionPolicy": "track"
@@ -259,7 +274,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.18.0",
       "versionPolicy": "track"
@@ -274,7 +289,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.4.1",
       "versionPolicy": "track"
@@ -289,7 +304,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.4",
       "versionPolicy": "track"
@@ -304,7 +319,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.46.0",
       "versionPolicy": "track"
@@ -319,7 +334,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.2.0",
       "versionPolicy": "track"
@@ -334,7 +349,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.8",
       "versionPolicy": "track"
@@ -349,7 +364,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.13",
       "versionPolicy": "track"
@@ -364,7 +379,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.5.11",
       "versionPolicy": "track"
@@ -379,7 +394,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.1",
       "versionPolicy": "track"
@@ -394,7 +409,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.1",
       "versionPolicy": "track"
@@ -409,7 +424,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.0",
       "versionPolicy": "track"
@@ -424,7 +439,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.30.1",
       "versionPolicy": "track"
@@ -439,7 +454,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.6",
       "versionPolicy": "track"
@@ -454,7 +469,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.0",
       "versionPolicy": "track"
@@ -469,7 +484,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "4.17.27",
       "versionPolicy": "track"
@@ -484,7 +499,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "2.3.0",
       "versionPolicy": "track"
@@ -499,7 +514,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.3",
       "versionPolicy": "track"
@@ -514,7 +529,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.89.1",
       "versionPolicy": "track"
@@ -529,7 +544,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:21:40.592Z",
+      "updatedAt": "2026-12-29T10:30:26.545Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.6.0",
       "versionPolicy": "track"
@@ -584,86 +599,86 @@
       "files": 74,
       "hash": "46cf50dd961641c4f2f468bf46f748b038ef2a6e1db06b4971b5ca134e74ce51",
       "name": "dev-god",
-      "updatedAt": "2026-12-29T10:21:40.592Z"
+      "updatedAt": "2026-12-29T10:30:26.545Z"
     },
     "domain-modeling": {
       "files": 4,
       "hash": "1031d64bd40116bf6d0a0e564a4da8cf859ee640b99746eca3f7420e6035ec5e",
       "name": "domain-modeling",
-      "updatedAt": "2026-12-29T10:21:40.592Z"
+      "updatedAt": "2026-12-29T10:30:26.545Z"
     },
     "find-skills": {
       "files": 1,
       "hash": "3cd4d505cdbbf851c8909c0117b9162d6da086d03c7d7e29853c7455e4d85910",
       "name": "find-skills",
-      "updatedAt": "2026-12-29T10:21:40.592Z"
+      "updatedAt": "2026-12-29T10:30:26.545Z"
     },
     "findskill": {
       "files": 5,
       "hash": "bca759b2e9dae1d803912a58a4d590102d4d83db4e17ddf88152b124c7176e65",
       "name": "findskill",
-      "updatedAt": "2026-12-29T10:21:40.592Z"
+      "updatedAt": "2026-12-29T10:30:26.545Z"
     },
     "frontend-design": {
       "files": 2,
       "hash": "a7072526844b67eb10fa8c2c1bad425f0171ff1c8702042fa4c55ca020f000e2",
       "name": "frontend-design",
-      "updatedAt": "2026-12-29T10:21:40.592Z"
+      "updatedAt": "2026-12-29T10:30:26.545Z"
     },
     "grill-me": {
       "files": 3,
       "hash": "9787f778fe3a15f28a0edd08431131e964b2edb03430e7fea01edd579adbddef",
       "name": "grill-me",
-      "updatedAt": "2026-12-29T10:21:40.592Z"
+      "updatedAt": "2026-12-29T10:30:26.545Z"
     },
     "grill-with-docs": {
       "files": 2,
       "hash": "bd0a413b35c31148ac8e3c9005b828935ed45ba48b77c84ca0632a99a122d031",
       "name": "grill-with-docs",
-      "updatedAt": "2026-12-29T10:21:40.592Z"
+      "updatedAt": "2026-12-29T10:30:26.545Z"
     },
     "grilling": {
       "files": 2,
       "hash": "48908604d133c7ae7c71bf0430127218bb7f86567c4fa88db6a7bd1fc7cc7e2a",
       "name": "grilling",
-      "updatedAt": "2026-12-29T10:21:40.592Z"
+      "updatedAt": "2026-12-29T10:30:26.545Z"
     },
     "handoff": {
       "files": 2,
       "hash": "bed59622b26c4e0524bae0d9d07b23de6ad8187c76edf97f3bac2d83d96d33fa",
       "name": "handoff",
-      "updatedAt": "2026-12-29T10:21:40.592Z"
+      "updatedAt": "2026-12-29T10:30:26.545Z"
     },
     "improve-codebase-architecture": {
       "files": 3,
       "hash": "af89c15d90ead730009bb8c6628ab748bc90751195f4e99da3725e214ceb2044",
       "name": "improve-codebase-architecture",
-      "updatedAt": "2026-12-29T10:21:40.592Z"
+      "updatedAt": "2026-12-29T10:30:26.545Z"
     },
     "setup-matt-pocock-skills": {
       "files": 7,
       "hash": "c9b1d0f9c099380153f6d0399a22eaa20350c57a235e13b0ec3c3580f3ce6e19",
       "name": "setup-matt-pocock-skills",
-      "updatedAt": "2026-12-29T10:21:40.592Z"
+      "updatedAt": "2026-12-29T10:30:26.545Z"
     },
     "tdd": {
       "files": 4,
       "hash": "7354677b59c5c71e0d9758e7d7ddbbaaeeb915c784e1383bc48565d455263ca5",
       "name": "tdd",
-      "updatedAt": "2026-12-29T10:21:40.592Z"
+      "updatedAt": "2026-12-29T10:30:26.545Z"
     },
     "triage": {
       "files": 4,
       "hash": "8c91039ceb423b920736906976a878d42d642c21631f38fd5b81c87e226b503c",
       "name": "triage",
-      "updatedAt": "2026-12-29T10:21:40.592Z"
+      "updatedAt": "2026-12-29T10:30:26.545Z"
     }
   },
   "status": {
     "lastError": null,
     "lastResult": "ok",
-    "lastSyncAt": "2026-12-29T10:21:40.592Z",
+    "lastSyncAt": "2026-12-29T10:30:26.545Z",
     "pendingActivation": []
   },
-  "updatedAt": "2026-12-29T10:21:40.592Z"
+  "updatedAt": "2026-12-29T10:30:26.545Z"
 }
