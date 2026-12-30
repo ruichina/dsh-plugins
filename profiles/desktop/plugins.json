@@ -12,7 +12,7 @@
       "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:30:26.285Z",
-      "updatedBy": "",
+      "updatedBy": "dev-32f872d0c76c3bf2",
       "version": null
     },
     "@deepseek-harness-tui/dsh-tui": {
@@ -55,7 +55,7 @@
       "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:30:26.285Z",
-      "updatedBy": "",
+      "updatedBy": "dev-32f872d0c76c3bf2",
       "version": null
     },
     "@lemoncat7/dsh-ssh": {
@@ -232,7 +232,7 @@
       "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:30:26.285Z",
-      "updatedBy": "",
+      "updatedBy": "dev-32f872d0c76c3bf2",
       "version": null
     },
     "dsh-at-file": {
@@ -247,7 +247,7 @@
       "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:30:26.285Z",
-      "updatedBy": "",
+      "updatedBy": "dev-32f872d0c76c3bf2",
       "version": null
     },
     "dsh-better-sidebar": {
@@ -318,7 +318,7 @@
       "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:30:26.285Z",
-      "updatedBy": "",
+      "updatedBy": "dev-32f872d0c76c3bf2",
       "version": null
     },
     "dsh-git-scm": {
@@ -403,7 +403,7 @@
       "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:30:26.285Z",
-      "updatedBy": "",
+      "updatedBy": "dev-32f872d0c76c3bf2",
       "version": null
     },
     "dsh-mole": {
@@ -432,7 +432,7 @@
       "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:30:26.285Z",
-      "updatedBy": "",
+      "updatedBy": "dev-32f872d0c76c3bf2",
       "version": null
     },
     "dsh-ops": {
@@ -531,7 +531,7 @@
       "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:30:26.285Z",
-      "updatedBy": "",
+      "updatedBy": "dev-32f872d0c76c3bf2",
       "version": null
     },
     "dsh-stock-tracker": {
@@ -546,7 +546,7 @@
       "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-29T10:30:26.285Z",
-      "updatedBy": "",
+      "updatedBy": "dev-32f872d0c76c3bf2",
       "version": null
     },
     "dsh-sysline": {
