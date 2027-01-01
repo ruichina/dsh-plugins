@@ -1,5 +1,5 @@
 {
-  "baseCommit": "56f444eb5c4626160693f5de2b261dc548a4a8b9",
+  "baseCommit": "68fa6c392d92b68d8919516afcc34d337ffa7b23",
   "device": {
     "arch": "x64",
     "dshVersion": "0.4.0-rc.1",
@@ -19,7 +19,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.22.1",
       "versionPolicy": "track"
@@ -27,31 +27,31 @@
     "@ebony-vinyl/dsh-our-free-model": {
       "enabled": true,
       "id": "@ebony-vinyl/dsh-our-free-model",
-      "installSpec": "@ebony-vinyl/dsh-our-free-model@3.2.8",
+      "installSpec": "@ebony-vinyl/dsh-our-free-model@3.2.10",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "3.2.8",
+      "version": "3.2.10",
       "versionPolicy": "track"
     },
     "@lemoncat7/dsh-ssh": {
       "enabled": true,
       "id": "@lemoncat7/dsh-ssh",
-      "installSpec": "@lemoncat7/dsh-ssh@1.26.0",
+      "installSpec": "@lemoncat7/dsh-ssh@1.27.0",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "1.26.0",
+      "version": "1.27.0",
       "versionPolicy": "track"
     },
     "@liustack/modlens": {
@@ -64,7 +64,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "3.28.1",
       "versionPolicy": "track"
@@ -79,7 +79,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "5.10.19",
       "versionPolicy": "track"
@@ -87,16 +87,16 @@
     "@michengai/dsh-code-review": {
       "enabled": true,
       "id": "@michengai/dsh-code-review",
-      "installSpec": "@michengai/dsh-code-review@1.0.26",
+      "installSpec": "@michengai/dsh-code-review@1.0.27",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "1.0.26",
+      "version": "1.0.27",
       "versionPolicy": "track"
     },
     "@nanmicoder/dsh-agent-teams": {
@@ -109,9 +109,24 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.34",
+      "versionPolicy": "track"
+    },
+    "@next-ai-drawio/dsh": {
+      "enabled": true,
+      "id": "@next-ai-drawio/dsh",
+      "installSpec": "@next-ai-drawio/dsh@0.1.2",
+      "origin": "npm",
+      "pinnedVersion": null,
+      "scope": {
+        "mode": "all"
+      },
+      "syncable": true,
+      "updatedAt": "2027-01-01T01:41:48.131Z",
+      "updatedBy": "dev-32f872d0c76c3bf2",
+      "version": "0.1.2",
       "versionPolicy": "track"
     },
     "@tt-a1i/archify-dsh": {
@@ -124,7 +139,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.2.0",
       "versionPolicy": "track"
@@ -139,7 +154,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.10.1",
       "versionPolicy": "track"
@@ -147,16 +162,16 @@
     "@xmanrui/dsh-im": {
       "enabled": true,
       "id": "@xmanrui/dsh-im",
-      "installSpec": "@xmanrui/dsh-im@5.16.1",
+      "installSpec": "@xmanrui/dsh-im@5.16.3",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "5.16.1",
+      "version": "5.16.3",
       "versionPolicy": "track"
     },
     "@zilliz/memsearch-dsh": {
@@ -169,7 +184,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.15",
       "versionPolicy": "track"
@@ -184,7 +199,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.219",
       "versionPolicy": "track"
@@ -199,7 +214,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "3.0.0",
       "versionPolicy": "track"
@@ -214,7 +229,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.6.3",
       "versionPolicy": "track"
@@ -229,7 +244,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.37.0",
       "versionPolicy": "track"
@@ -237,31 +252,31 @@
     "dsh-context": {
       "enabled": true,
       "id": "dsh-context",
-      "installSpec": "dsh-context@0.101.3",
+      "installSpec": "dsh-context@0.103.0",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.101.3",
+      "version": "0.103.0",
       "versionPolicy": "track"
     },
     "dsh-cost-meter": {
       "enabled": true,
       "id": "dsh-cost-meter",
-      "installSpec": "dsh-cost-meter@1.9.140",
+      "installSpec": "dsh-cost-meter@1.9.151",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "1.9.140",
+      "version": "1.9.151",
       "versionPolicy": "track"
     },
     "dsh-ego-browser": {
@@ -274,7 +289,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.18.0",
       "versionPolicy": "track"
@@ -289,7 +304,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.4.1",
       "versionPolicy": "track"
@@ -304,7 +319,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.4",
       "versionPolicy": "track"
@@ -312,16 +327,16 @@
     "dsh-ide-git": {
       "enabled": true,
       "id": "dsh-ide-git",
-      "installSpec": "dsh-ide-git@0.46.0",
+      "installSpec": "dsh-ide-git@0.48.1",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.46.0",
+      "version": "0.48.1",
       "versionPolicy": "track"
     },
     "dsh-mcp-progressive": {
@@ -334,7 +349,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.2.0",
       "versionPolicy": "track"
@@ -342,16 +357,16 @@
     "dsh-mnemon": {
       "enabled": true,
       "id": "dsh-mnemon",
-      "installSpec": "dsh-mnemon@1.0.8",
+      "installSpec": "dsh-mnemon@1.0.11",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "1.0.8",
+      "version": "1.0.11",
       "versionPolicy": "track"
     },
     "dsh-mole": {
@@ -364,7 +379,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.1.13",
       "versionPolicy": "track"
@@ -372,31 +387,31 @@
     "dsh-ops": {
       "enabled": true,
       "id": "dsh-ops",
-      "installSpec": "dsh-ops@0.5.11",
+      "installSpec": "dsh-ops@0.5.13",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.5.11",
+      "version": "0.5.13",
       "versionPolicy": "track"
     },
-    "dsh-plugin-aitoearn": {
+    "dsh-plugin-memory": {
       "enabled": true,
-      "id": "dsh-plugin-aitoearn",
-      "installSpec": "github:yikart/AiToEarn#path:/skills/dsh-plugin-aitoearn",
-      "origin": "git",
+      "id": "dsh-plugin-memory",
+      "installSpec": "dsh-plugin-memory@0.22.5",
+      "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.1.1",
+      "version": "0.22.5",
       "versionPolicy": "track"
     },
     "dsh-polymarket-knowhow": {
@@ -409,7 +424,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.1",
       "versionPolicy": "track"
@@ -424,7 +439,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.0",
       "versionPolicy": "track"
@@ -432,16 +447,16 @@
     "dsh-rewind-plugin": {
       "enabled": true,
       "id": "dsh-rewind-plugin",
-      "installSpec": "dsh-rewind-plugin@0.30.1",
+      "installSpec": "dsh-rewind-plugin@0.30.2",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "0.30.1",
+      "version": "0.30.2",
       "versionPolicy": "track"
     },
     "dsh-session-delete-pro": {
@@ -454,7 +469,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.6",
       "versionPolicy": "track"
@@ -469,7 +484,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "1.0.0",
       "versionPolicy": "track"
@@ -484,7 +499,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "4.17.27",
       "versionPolicy": "track"
@@ -499,7 +514,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "2.3.0",
       "versionPolicy": "track"
@@ -514,7 +529,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.3.3",
       "versionPolicy": "track"
@@ -522,16 +537,16 @@
     "dshmarket": {
       "enabled": true,
       "id": "dshmarket",
-      "installSpec": "dshmarket@1.89.1",
+      "installSpec": "dshmarket@1.89.3",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
-      "version": "1.89.1",
+      "version": "1.89.3",
       "versionPolicy": "track"
     },
     "superpowers-dsh": {
@@ -544,7 +559,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-29T10:30:26.545Z",
+      "updatedAt": "2027-01-01T01:41:48.131Z",
       "updatedBy": "dev-32f872d0c76c3bf2",
       "version": "0.6.0",
       "versionPolicy": "track"
@@ -591,6 +606,11 @@
       "at": "2026-12-29T10:21:40.592Z",
       "id": "@chrischjh/dsh-rea",
       "name": "@chrischjh/dsh-rea"
+    },
+    {
+      "at": "2027-01-01T01:41:48.131Z",
+      "id": "dsh-plugin-aitoearn",
+      "name": "dsh-plugin-aitoearn"
     }
   ],
   "schemaVersion": 2,
@@ -599,86 +619,86 @@
       "files": 74,
       "hash": "46cf50dd961641c4f2f468bf46f748b038ef2a6e1db06b4971b5ca134e74ce51",
       "name": "dev-god",
-      "updatedAt": "2026-12-29T10:30:26.545Z"
+      "updatedAt": "2027-01-01T01:41:48.131Z"
     },
     "domain-modeling": {
       "files": 4,
       "hash": "1031d64bd40116bf6d0a0e564a4da8cf859ee640b99746eca3f7420e6035ec5e",
       "name": "domain-modeling",
-      "updatedAt": "2026-12-29T10:30:26.545Z"
+      "updatedAt": "2027-01-01T01:41:48.131Z"
     },
     "find-skills": {
       "files": 1,
       "hash": "3cd4d505cdbbf851c8909c0117b9162d6da086d03c7d7e29853c7455e4d85910",
       "name": "find-skills",
-      "updatedAt": "2026-12-29T10:30:26.545Z"
+      "updatedAt": "2027-01-01T01:41:48.131Z"
     },
     "findskill": {
       "files": 5,
       "hash": "bca759b2e9dae1d803912a58a4d590102d4d83db4e17ddf88152b124c7176e65",
       "name": "findskill",
-      "updatedAt": "2026-12-29T10:30:26.545Z"
+      "updatedAt": "2027-01-01T01:41:48.131Z"
     },
     "frontend-design": {
       "files": 2,
       "hash": "a7072526844b67eb10fa8c2c1bad425f0171ff1c8702042fa4c55ca020f000e2",
       "name": "frontend-design",
-      "updatedAt": "2026-12-29T10:30:26.545Z"
+      "updatedAt": "2027-01-01T01:41:48.131Z"
     },
     "grill-me": {
       "files": 3,
       "hash": "9787f778fe3a15f28a0edd08431131e964b2edb03430e7fea01edd579adbddef",
       "name": "grill-me",
-      "updatedAt": "2026-12-29T10:30:26.545Z"
+      "updatedAt": "2027-01-01T01:41:48.131Z"
     },
     "grill-with-docs": {
       "files": 2,
       "hash": "bd0a413b35c31148ac8e3c9005b828935ed45ba48b77c84ca0632a99a122d031",
       "name": "grill-with-docs",
-      "updatedAt": "2026-12-29T10:30:26.545Z"
+      "updatedAt": "2027-01-01T01:41:48.131Z"
     },
     "grilling": {
       "files": 2,
       "hash": "48908604d133c7ae7c71bf0430127218bb7f86567c4fa88db6a7bd1fc7cc7e2a",
       "name": "grilling",
-      "updatedAt": "2026-12-29T10:30:26.545Z"
+      "updatedAt": "2027-01-01T01:41:48.131Z"
     },
     "handoff": {
       "files": 2,
       "hash": "bed59622b26c4e0524bae0d9d07b23de6ad8187c76edf97f3bac2d83d96d33fa",
       "name": "handoff",
-      "updatedAt": "2026-12-29T10:30:26.545Z"
+      "updatedAt": "2027-01-01T01:41:48.131Z"
     },
     "improve-codebase-architecture": {
       "files": 3,
       "hash": "af89c15d90ead730009bb8c6628ab748bc90751195f4e99da3725e214ceb2044",
       "name": "improve-codebase-architecture",
-      "updatedAt": "2026-12-29T10:30:26.545Z"
+      "updatedAt": "2027-01-01T01:41:48.131Z"
     },
     "setup-matt-pocock-skills": {
       "files": 7,
       "hash": "c9b1d0f9c099380153f6d0399a22eaa20350c57a235e13b0ec3c3580f3ce6e19",
       "name": "setup-matt-pocock-skills",
-      "updatedAt": "2026-12-29T10:30:26.545Z"
+      "updatedAt": "2027-01-01T01:41:48.131Z"
     },
     "tdd": {
       "files": 4,
       "hash": "7354677b59c5c71e0d9758e7d7ddbbaaeeb915c784e1383bc48565d455263ca5",
       "name": "tdd",
-      "updatedAt": "2026-12-29T10:30:26.545Z"
+      "updatedAt": "2027-01-01T01:41:48.131Z"
     },
     "triage": {
       "files": 4,
       "hash": "8c91039ceb423b920736906976a878d42d642c21631f38fd5b81c87e226b503c",
       "name": "triage",
-      "updatedAt": "2026-12-29T10:30:26.545Z"
+      "updatedAt": "2027-01-01T01:41:48.131Z"
     }
   },
   "status": {
     "lastError": null,
     "lastResult": "ok",
-    "lastSyncAt": "2026-12-29T10:30:26.545Z",
+    "lastSyncAt": "2027-01-01T01:41:48.131Z",
     "pendingActivation": []
   },
-  "updatedAt": "2026-12-29T10:30:26.545Z"
+  "updatedAt": "2027-01-01T01:41:48.131Z"
 }

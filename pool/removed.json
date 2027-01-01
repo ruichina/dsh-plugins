@@ -36,11 +36,16 @@
       "id": "dsh-openfin"
     },
     {
+      "at": "2027-01-01T01:41:48.131Z",
+      "by": "dev-32f872d0c76c3bf2",
+      "id": "dsh-plugin-aitoearn"
+    },
+    {
       "at": "2026-12-11T06:23:42.306Z",
       "by": "dev-32f872d0c76c3bf2",
       "id": "dsh-stock-panel"
     }
   ],
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T10:30:26.545Z"
+  "updatedAt": "2027-01-01T01:41:48.131Z"
 }
